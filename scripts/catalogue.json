@@ -1,0 +1,268 @@
+[
+  {
+    "key": "home",
+    "slug": "kiosksupply",
+    "label": "Home",
+    "name": "KioskSupply Malaysia",
+    "hue": "#0a1c25",
+    "file": "home-hornbill.webp",
+    "character": "Jade hornbill",
+    "title": "KioskSupply Malaysia company and platform directory",
+    "meta": "Find out who runs KioskSupply Malaysia, how the directory lists platform names and where to report a correction.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A2:J2",
+    "related": []
+  },
+  {
+    "key": "directory",
+    "slug": "platform-information",
+    "label": "Platform directory",
+    "name": "Platform directory",
+    "hue": "#19142c",
+    "file": "directory-owl.webp",
+    "character": "Midnight owl",
+    "title": "Platform directory and verification checklist",
+    "meta": "Browse the platform names and use a checklist to distinguish brand owners, software suppliers and operators, then check a claim or report an error.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A18:J18",
+    "related": []
+  },
+  {
+    "key": "mega",
+    "slug": "mega888",
+    "label": "Mega888",
+    "name": "Mega888",
+    "hue": "#0c203c",
+    "file": "mega888-dragon.webp",
+    "character": "Cloud dragon",
+    "title": "Mega888 operator claims and payment warning signs",
+    "meta": "Learn what a Mega888 listing tells you about the operator and how to recognise impersonation, copied licence badges and unusual payment requests.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A3:J3",
+    "related": [
+      "live22",
+      "pussy888"
+    ]
+  },
+  {
+    "key": "pussy888",
+    "slug": "pussy888",
+    "label": "Pussy888",
+    "name": "Pussy888",
+    "hue": "#291336",
+    "file": "pussy888-panther.webp",
+    "character": "Moonlit panther",
+    "title": "Pussy888 identity checks and copied logos",
+    "meta": "See why similar logos can be misleading and which details to compare when checking a Pussy888 domain, operator or app publisher.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A4:J4",
+    "related": [
+      "xe88",
+      "playboy"
+    ]
+  },
+  {
+    "key": "918kiss",
+    "slug": "918kiss",
+    "label": "918Kiss",
+    "name": "918Kiss",
+    "hue": "#092831",
+    "file": "918kiss-siren.webp",
+    "character": "Coral siren",
+    "title": "918Kiss brand and account operator checks",
+    "meta": "A brand and an account operator can be different parties. Learn which terms and company details to check for a service labelled 918Kiss.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A5:J5",
+    "related": [
+      "ace333",
+      "joker-gaming"
+    ]
+  },
+  {
+    "key": "joker-gaming",
+    "slug": "joker-gaming",
+    "label": "Joker Gaming",
+    "name": "Joker Gaming",
+    "hue": "#281832",
+    "file": "joker-gaming-jester.webp",
+    "character": "Clockwork jester",
+    "title": "Joker Gaming supplier and operator roles",
+    "meta": "Learn how to distinguish a Joker Gaming software supplier, operator and distributor, and what evidence supports each role.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A6:J6",
+    "related": [
+      "918kiss",
+      "king855"
+    ]
+  },
+  {
+    "key": "live22",
+    "slug": "live22",
+    "label": "Live22",
+    "name": "Live22",
+    "hue": "#0a2034",
+    "file": "live22-falcon.webp",
+    "character": "Storm falcon",
+    "title": "Live22 support messages and identity checks",
+    "meta": "Learn what to check when a message claims to come from Live22 support and why a logo alone cannot identify the sender.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A7:J7",
+    "related": [
+      "mega",
+      "xe88"
+    ]
+  },
+  {
+    "key": "newtown",
+    "slug": "newtown",
+    "label": "Newtown",
+    "name": "Newtown",
+    "hue": "#10272b",
+    "file": "newtown-architect.webp",
+    "character": "Skyline architect",
+    "title": "How to distinguish businesses named Newtown",
+    "meta": "Learn how a registered company name, website address and app publisher can help distinguish businesses that share the Newtown name.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A8:J8",
+    "related": [
+      "suncity",
+      "lucky-palace"
+    ]
+  },
+  {
+    "key": "king855",
+    "slug": "king855",
+    "label": "King855",
+    "name": "King855",
+    "hue": "#11281f",
+    "file": "king855-lion.webp",
+    "character": "Crown lion",
+    "title": "King855 licence scope and operator checks",
+    "meta": "Learn which company, service and activity a licence record must cover before it can support a claim made about King855.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A9:J9",
+    "related": [
+      "scr888",
+      "roller-casino"
+    ]
+  },
+  {
+    "key": "xe88",
+    "slug": "xe88",
+    "label": "Xe88",
+    "name": "Xe88",
+    "hue": "#151f3b",
+    "file": "xe88-fox.webp",
+    "character": "Prism fox",
+    "title": "Xe88 domain spelling and publisher checks",
+    "meta": "Check the spelling of a Xe88 web address and compare the operator and publisher details with independent records.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A10:J10",
+    "related": [
+      "pussy888",
+      "live22"
+    ]
+  },
+  {
+    "key": "scr888",
+    "slug": "scr888",
+    "label": "SCR888",
+    "name": "SCR888",
+    "hue": "#152439",
+    "file": "scr888-scarab.webp",
+    "character": "Scarab keeper",
+    "title": "SCR888 certificate and regulator checks",
+    "meta": "See what to compare in a third-party SCR888 certificate and a regulator’s own record, including the company, domain and covered activities.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A11:J11",
+    "related": [
+      "king855",
+      "roller-casino"
+    ]
+  },
+  {
+    "key": "evo888",
+    "slug": "evo888",
+    "label": "Evo888",
+    "name": "Evo888",
+    "hue": "#30161a",
+    "file": "evo888-phoenix.webp",
+    "character": "Ember phoenix",
+    "title": "Evo888 name and brand ownership checks",
+    "meta": "Find out why shared words or numbers do not establish common ownership and which records can help identify the Evo888 brand.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A12:J12",
+    "related": [
+      "playboy",
+      "lucky-palace"
+    ]
+  },
+  {
+    "key": "ace333",
+    "slug": "ace333",
+    "label": "Ace333",
+    "name": "Ace333",
+    "hue": "#2d2417",
+    "file": "ace333-cartographer.webp",
+    "character": "Desert cartographer",
+    "title": "Ace333 service terms and account responsibility",
+    "meta": "Learn where to look in service terms for the company handling an Ace333 account and how that role can differ from brand ownership.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A13:J13",
+    "related": [
+      "918kiss",
+      "joker-gaming"
+    ]
+  },
+  {
+    "key": "lucky-palace",
+    "slug": "lucky-palace",
+    "label": "Lucky Palace (LP)",
+    "name": "Lucky Palace",
+    "hue": "#092837",
+    "file": "lucky-palace-peacock.webp",
+    "character": "Palace peacock",
+    "title": "Lucky Palace and the meaning of LP",
+    "meta": "See how the directory uses LP and which records would establish that an abbreviation and a full brand name refer to the same business.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A14:J14",
+    "related": [
+      "newtown",
+      "evo888"
+    ]
+  },
+  {
+    "key": "playboy",
+    "slug": "playboy",
+    "label": "PlayBoy / PlayBoy Casino",
+    "name": "PlayBoy Casino",
+    "hue": "#2d132e",
+    "file": "playboy-illusionist.webp",
+    "character": "Velvet illusionist",
+    "title": "PlayBoy Casino name and affiliation checks",
+    "meta": "Learn how to assess a claimed connection between PlayBoy Casino and a similarly named business using ownership and permission records.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A15:J15",
+    "related": [
+      "evo888",
+      "pussy888"
+    ]
+  },
+  {
+    "key": "roller-casino",
+    "slug": "roller-casino",
+    "label": "Roller Casino",
+    "name": "Roller Casino",
+    "hue": "#0b282b",
+    "file": "roller-casino-horse.webp",
+    "character": "Comet rider",
+    "title": "Roller Casino claims across jurisdictions",
+    "meta": "See how to check the country, service and legal entity covered by a claimed Roller Casino authorisation.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A16:J16",
+    "related": [
+      "scr888",
+      "king855"
+    ]
+  },
+  {
+    "key": "suncity",
+    "slug": "suncity",
+    "label": "SunCity",
+    "name": "SunCity",
+    "hue": "#311e15",
+    "file": "suncity-tiger.webp",
+    "character": "Solar tiger",
+    "title": "SunCity company and market identification",
+    "meta": "Learn how to match the SunCity name to a company and domain, then check which market a claim actually covers.",
+    "source": "https://docs.google.com/spreadsheets/d/1XLo97cADF35QUZZzPLkMsDsGjRj3oZ2YvajaxUwXgPc/edit#gid=546533095&range=A17:J17",
+    "related": [
+      "newtown",
+      "ace333"
+    ]
+  }
+]

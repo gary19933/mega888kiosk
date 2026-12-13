@@ -1,0 +1,155 @@
+/*
+Theme Name: KioskSupply Guide
+Description: A standalone KioskSupply website with a platform directory, illustrated guide layouts, optional Primary menu and built-in support for standard WordPress posts and pages.
+Version: 3.0.0
+Requires at least: 6.3
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: kiosksupply-guide
+*/
+
+/* Only the standalone index template loads this stylesheet. */
+@font-face {
+    font-family: KSGManrope;
+    src: url("assets/fonts/manrope.woff2") format("woff2");
+    font-weight: 200 800;
+    font-display: swap;
+}
+@font-face {
+    font-family: KSGDisplay;
+    src: url("assets/fonts/dm-display.woff2") format("woff2");
+    font-display: swap;
+}
+@font-face {
+    font-family: KSGDisplay;
+    src: url("assets/fonts/dm-italic.woff2") format("woff2");
+    font-style: italic;
+    font-display: swap;
+}
+body.ksg-fallback:not(.ks-document) {
+    margin: 0;
+    background: #070e19;
+}
+.ksg-frame {
+    --gold: #f4cf83;
+    --paper: #fffaf0;
+    --line: rgba(207, 222, 255, .16);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: radial-gradient(ellipse 85% 520px at 10% 0, #102338, transparent), #070e19;
+    color: #c0ccdc;
+    font: 500 1.0625rem/1.78 KSGManrope, Arial, sans-serif;
+    overflow-wrap: anywhere;
+    color-scheme: dark;
+}
+.ksg-frame *, .ksg-frame *::before, .ksg-frame *::after { box-sizing: border-box; }
+.ksg-frame a { color: var(--gold); text-underline-offset: .22em; }
+.ksg-frame a:hover { color: var(--paper); }
+.ksg-frame :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+.ksg-frame .screen-reader-text:not(:focus), .ksg-skip:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+.ksg-skip:focus { align-self: flex-start; margin: 1rem; }
+.ksg-header, .ksg-footer { background: #060c16; }
+.ksg-header { border-bottom: 1px solid #c5a35d3b; }
+.ksg-footer { border-top: 1px solid var(--line); font-size: .9rem; }
+.ksg-wrap, .ksg-main { width: min(88%, 75rem); margin-inline: auto; }
+.ksg-wrap, .ksg-header ul, .ksg-frame .nav-links, .ksg-frame .search-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .75rem 1.5rem;
+}
+.ksg-wrap { justify-content: space-between; padding-block: 1.35rem; }
+.ksg-wrap > * { min-width: 0; }
+.ksg-frame .ksg-name {
+    color: var(--paper);
+    font-size: clamp(1.3rem, 3vw, 1.65rem);
+    letter-spacing: -.04em;
+    line-height: 1.25;
+    font-weight: 800;
+    text-decoration: none;
+}
+.ksg-name::before { content: "◆"; color: var(--gold); font-size: .7em; margin-inline-end: .55em; }
+.ksg-header .custom-logo { display: block; max-height: 3rem; width: auto; object-fit: contain; }
+.ksg-header ul { list-style: none; padding: 0; margin: 0; font-size: .95rem; font-weight: 650; }
+.ksg-header nav a { color: #e0e5ed; text-decoration: none; }
+.ksg-header nav :is(a[aria-current], a:hover) { color: var(--gold); }
+.ksg-header nav a[aria-current] { text-decoration: underline; text-underline-offset: .55em; }
+.ksg-main { flex: 1; max-width: 48rem; padding-block: clamp(3rem, 7vw, 6.5rem); }
+.ksg-main :where(h1, h2, h3, h4, h5, h6) {
+    font: 400 1.4rem/1.15 KSGDisplay, Georgia, serif;
+    color: var(--paper);
+    letter-spacing: -.022em;
+    margin: 1.25em 0 .6em;
+    text-wrap: balance;
+}
+.ksg-main h1 { font-size: clamp(2.5rem, 6vw, 4.4rem); margin-top: 0; }
+.ksg-main h2 { font-size: clamp(2rem, 4vw, 2.65rem); }
+.ksg-main h3 { font-size: 1.7rem; }
+.ksg-entry > h2 { margin-top: 0; }
+.ksg-entry > h2 a { text-decoration: none; color: var(--paper); }
+.ksg-entry > h2 a:hover { color: var(--gold); }
+.ksg-entry > time {
+    display: block;
+    margin-bottom: 1.1rem;
+    color: var(--gold);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+.ksg-entry + .ksg-entry, .ksg-comments, .ksg-frame .navigation {
+    margin-top: 3rem;
+    padding-top: 2.75rem;
+    border-top: 1px solid var(--line);
+}
+.ksg-copy { display: flow-root; }
+.ksg-copy > :first-child, .ksg-comments > :first-child { margin-top: 0; }
+.ksg-frame :where(img, video, iframe, figure, .wp-caption) { max-width: 100%; }
+.ksg-frame :where(img, video) { height: auto; }
+.ksg-featured { display: block; margin: 0 auto 2rem; border-radius: 1rem; }
+.ksg-frame figure { margin-inline: auto; }
+.ksg-frame :is(figcaption, .wp-caption-text, .comment-metadata) { font-size: .875rem; }
+.ksg-frame .aligncenter { display: block; margin-inline: auto; }
+.ksg-frame .alignleft { float: left; margin: .3rem 1.5rem 1rem 0; }
+.ksg-frame .alignright { float: right; margin: .3rem 0 1rem 1.5rem; }
+.ksg-frame blockquote { margin-inline: 0; padding-inline-start: 1.5rem; border-inline-start: 3px solid var(--gold); }
+.ksg-frame pre, .ksg-frame table { display: block; max-width: 100%; overflow: auto; }
+.ksg-frame pre { padding: 1rem; background: #0d1f32; }
+.ksg-frame :is(td, th) { padding: .6em; border: 1px solid var(--line); }
+.ksg-frame :is(input, textarea, select, button) {
+    max-width: 100%;
+    background: #0e1b2d;
+    color: var(--paper);
+    border: 1px solid #627187;
+    border-radius: .5rem;
+    padding: .65rem 1rem;
+    font: inherit;
+}
+.ksg-frame :is(button, input[type="submit"]) {
+    background: var(--gold);
+    border-color: transparent;
+    color: #070e19;
+    font-weight: 800;
+    cursor: pointer;
+}
+.ksg-frame :is(button, input[type="submit"]):hover { background: var(--paper); }
+.ksg-frame .search-form label { flex: 1 1 14rem; min-width: 0; }
+.ksg-frame :is(.search-field, textarea) { width: 100%; }
+.ksg-discussion, .ksg-discussion ol { list-style: none; padding-inline-start: 0; }
+.ksg-discussion .children { padding-inline-start: clamp(.5rem, 3vw, 2rem); }
+.ksg-discussion .comment-body { padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.ksg-discussion .avatar { border-radius: 50%; vertical-align: middle; }
+@media (max-width: 36rem) {
+    .ksg-frame { font-size: 1rem; }
+    .ksg-header ul { gap: .65rem 1rem; }
+    .ksg-frame :is(.alignleft, .alignright) { float: none; margin-inline: 0; }
+}

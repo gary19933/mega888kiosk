@@ -1,0 +1,20 @@
+# Local operating system files
+.DS_Store
+._*
+Thumbs.db
+
+# Local tooling and temporary files
+node_modules/
+*.log
+*.swp
+*.tmp
+
+# WordPress configuration, secrets and database exports
+wp-config.php
+.env
+.env.*
+!.env.example
+*.sql
+*.sql.gz
+*.pem
+*.key

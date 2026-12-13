@@ -1,0 +1,21 @@
+.ks3-app{max-width:1070px;color:#1b3043}
+.ks3-banner{margin-top:18px;border-radius:10px;background:linear-gradient(95deg,#071121 25%,#0a2532 53%,transparent 85%),url(media/home-hornbill.webp) right 42%/min(460px,55%) auto no-repeat,#071121;padding:29px 32px;color:white}
+.ks3-banner .ks3-cap{font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#f2ce83;font-size:11px}
+.ks3-banner h2{font:normal 34px/1.14 Georgia,serif;color:white;margin:8px 0}
+.ks3-domain{font-size:14px;color:#cfdae3;overflow-wrap:anywhere}
+.ks3-box{background:#fff;margin:17px 0;padding:24px 30px;border:1px solid #d7dce0;border-radius:10px}
+.ks3-app .ks3-box h2{font-size:21px;font-weight:600;margin:0 0 10px;line-height:1.25}
+.ks3-app .ks3-box p{font-size:14px;line-height:1.58;max-width:84ch;margin:9px 0 16px}
+.ks3-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px;font-weight:600;color:#566879}
+.ks3-steps span{border-bottom:3px solid #dfe5eb;padding-bottom:12px}
+.ks3-steps span[aria-current]{color:#065e66;border-color:#14736f}
+.ks3-app .ks3-form label{display:block;margin:15px 0}
+.ks3-app .button.button-primary{background:#085b62;border-color:#085b62}
+.ks3-app .button.button-primary:hover{background:#083c46}
+.ks3-app .ks3-form [role=status]{margin-left:10px}
+.ks3-scroll{overflow:auto}
+.ks3-app .widefat td,.ks3-app .widefat th{vertical-align:middle;padding:10px 14px}
+.ks3-app .widefat th{font-weight:600;background:#f0f4f7}
+.ks3-record{display:flex;align-items:center;gap:13px}.ks3-record img{object-fit:cover;border-radius:50%}
+.ks3-restore summary{font-weight:600;cursor:pointer}
+@media(max-width:720px){.ks3-banner,.ks3-box{padding:20px 15px}.ks3-banner h2{font-size:25px;max-width:56%}.ks3-steps{font-size:12px}.ks3-record{min-width:200px}}
